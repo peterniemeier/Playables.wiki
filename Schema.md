@@ -24,6 +24,7 @@ Column Name | Data Type | Details
 --- | --- | ---
 `id` | integer | not null, primary key
 `project_id`|integer|not null
+`body`|string|not null
 `created_at`|datetime|not null
 `updated_at`|datetime|not null
 
