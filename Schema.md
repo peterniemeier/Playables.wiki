@@ -37,14 +37,6 @@ Column Name | Data Type | Details
 `created_at`|datetime|not null
 `updated_at`|datetime|not null
 
-## `tags`
-Column Name | Data Type | Details
---- | --- | ---
-`id` | integer | not null, primary key
-`name`|string|not null
-`created_at`|datetime|not null
-`updated_at`|datetime|not null
-
 ## `project_tags`
 Column Name | Data Type | Details
 --- | --- | ---
