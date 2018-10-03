@@ -1,4 +1,4 @@
-Welcome to the Instructibles Clone wiki!
+Welcome to the Instructables Clone wiki!
 
 # Playables
 
