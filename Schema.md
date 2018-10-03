@@ -23,8 +23,38 @@ Column Name | Data Type | Details
 Column Name | Data Type | Details
 --- | --- | ---
 `id` | integer | not null, primary key
-`project_id`|integer|not null
+`project_id`|integer|not null, indexed
 `body`|string|not null
+`created_at`|datetime|not null
+`updated_at`|datetime|not null
+* `project_id` references `projects`
+
+## `media`
+Column Name | Data Type | Details
+--- | --- | ---
+`id` | integer | not null, primary key
+`project_id`|integer|not null, indexed
+`image_id`|string|not null, indexed
+`video_id`|string|not null, indexed
+`created_at`|datetime|not null
+`updated_at`|datetime|not null
+* `project_id` references `projects`
+* `image_id` references `videos`
+* `image_id` references `images`
+
+## `images`
+Column Name | Data Type | Details
+--- | --- | ---
+`id` | integer | not null, primary key
+`image`|blob|not null
+`created_at`|datetime|not null
+`updated_at`|datetime|not null
+
+## `videos`
+Column Name | Data Type | Details
+--- | --- | ---
+`id` | integer | not null, primary key
+`video`|blob|not null
 `created_at`|datetime|not null
 `updated_at`|datetime|not null
 
@@ -37,3 +67,5 @@ Column Name | Data Type | Details
 `project_id`|string|not null, indexed, unique
 `created_at`|datetime|not null
 `updated_at`|datetime|not null
+* `user_id` references `users`
+* `project_id` references `projects`
