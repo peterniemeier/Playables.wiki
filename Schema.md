@@ -29,18 +29,32 @@ Column Name | Data Type | Details
 `updated_at`|datetime|not null
 * `project_id` references `projects`
 
-## `media`
+## `tags`
+Column Name | Data Type | Details
+--- | --- | ---
+`id` | integer | not null, primary key
+`name`|string|not null
+`created_at`|datetime|not null
+`updated_at`|datetime|not null
+
+## `tags`
+Column Name | Data Type | Details
+--- | --- | ---
+`id` | integer | not null, primary key
+`name`|string|not null
+`created_at`|datetime|not null
+`updated_at`|datetime|not null
+
+## `project_tags`
 Column Name | Data Type | Details
 --- | --- | ---
 `id` | integer | not null, primary key
 `project_id`|integer|not null, indexed
-`image_id`|string|not null, indexed
-`video_id`|string|not null, indexed
+`tag_id`|integer|not null, indexed
 `created_at`|datetime|not null
 `updated_at`|datetime|not null
 * `project_id` references `projects`
-* `image_id` references `videos`
-* `image_id` references `images`
+* `tag_id` references `tags`
 
 ## `images`
 Column Name | Data Type | Details
