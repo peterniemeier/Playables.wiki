@@ -3,40 +3,49 @@
 ```
 {
   entities: {
-    chirps: {
+    comments: {
       1: {
         id: 1,
-        body: "bluebirds like blueberries",
-        authorId: 11,
-        likerIds: [11, 25]
-      },
-      2: {
-        id: 2,
-        body: "bluebirds also like blue potatoes",
-        authorId: 25,
-        likerIds: []
-      },
-      3: {
-        id: 3,
-        body: "bluebirds are more like fruit",
-        authorId: 11,
-        likerIds: [25]
+        body: "These images really helped show the process!",
+        user_id: 2,
+        project_id: 4
       }
     },
     users: {
-      11: {
-        id: 11,
-        username: "blue_macaw",
-        authoredChirpIds: [1, 3],
-        likedChirpIds: [1],
-        
-      },
-      25: {
-        id: 25,
-        username: "blue_toucan",
-        authoredChirpIds: [2],
-        likedChirpIds: [1, 3],
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+      1: {
+        id: 1,
+        username: "octopusma",
+        password_digest: 92b15d6c8dc4beb5f559,
+      }
+    }
+  },
+    projects: {
+      1: {
+        id: 1,
+        title: "Retro Cocktail Cabinet"
+      }
+    }
+  },
+    steps: {
+      99: {
+        id: 99,
+        project_id: 137,
+        body: "You can build your own controls by ordering the individual buttons, trackball, spinner, wires, and what’s called an I-PAC controller and plug it into your PC or you can order pre-built controls that fit cleanly into the cabinet and easily connect to your PC."
+      }
+    }
+  },
+    tags: {
+      7: {
+        id: 7,
+        name: console
+      }
+    }
+  },
+    project_tags: {
+      42: {
+        id: 42,
+        project_id: 4,
+        tag_id: 7
       }
     }
   },
@@ -45,8 +54,8 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    newProject: ["Project title cannot be blank"],
   },
-  session: { currentUserId: 25 }
+  session: { currentUserId: 1 }
 }
 ```
