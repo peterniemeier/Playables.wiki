@@ -48,22 +48,6 @@ Column Name | Data Type | Details
 * `project_id` references `projects`
 * `tag_id` references `tags`
 
-## `images`
-Column Name | Data Type | Details
---- | --- | ---
-`id` | integer | not null, primary key
-`image`|blob|not null
-`created_at`|datetime|not null
-`updated_at`|datetime|not null
-
-## `videos`
-Column Name | Data Type | Details
---- | --- | ---
-`id` | integer | not null, primary key
-`video`|blob|not null
-`created_at`|datetime|not null
-`updated_at`|datetime|not null
-
 ## `comments`
 Column Name | Data Type | Details
 --- | --- | ---
