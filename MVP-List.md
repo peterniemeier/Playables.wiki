@@ -5,7 +5,7 @@
 * Heroku
 * Production README
 * Projects
-* * Test
+ * Test
 * Commenting on projects
 * Adding photos and videos to projects
 * Searching projects by keyword
