@@ -6,7 +6,9 @@
  * Users can use a demo login to try the site
  * Users can't use certain features without logging in (creating projects & commenting)
 ## 2. Heroku (1 hour)
+ * Site viewable on Heroku
 ## 3. Production README (4 hours)
+ * README file generated with project information
 ## 4. Projects (CRUD) (2 days)
  * Logged in users can create projects made up of steps
  * Tags can be associated to a project
