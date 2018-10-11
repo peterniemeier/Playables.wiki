@@ -21,6 +21,7 @@ Components render in root.html.erb
 
 * `/projects`
   * `ProjectIndex`
+    * `ProjectIndexItem
 * `/projects/:projectId`
   * `ProjectShow`
   * `TagIndex`
