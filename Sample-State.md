@@ -23,6 +23,7 @@
       1: {
         id: 1,
         title: "Retro Cocktail Cabinet"
+        description: "A table-style, sit-down, version of an arcade cabinet"
       }
     }
   },
@@ -41,7 +42,7 @@
       }
     }
   },
-    project_tags: {
+    projectTags: {
       42: {
         id: 42,
         project_id: 4,
