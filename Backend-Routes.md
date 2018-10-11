@@ -1,4 +1,2 @@
 ## HTML
-***
-
 * `GET` `StaticPagesController#root`
