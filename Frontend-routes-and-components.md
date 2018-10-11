@@ -24,13 +24,14 @@ Components render in root.html.erb
     * `ProjectIndexItem`
 * `/projects/:projectId`
   * `ProjectShow`
+  * `CommentIndex`
+  * `CommentIndexItem`
+  * `CommentForm`
   * `TagIndex`
     * `TagIndexItem`
   * `StepIndex`
     * `StepIndexItem`
-  * `CommentForm`
-  * `CommentIndex`
-    * `CommentIndexItem`
+
 * `/projects/:projectId/edit`
   * `ProjectEditForm`
 
