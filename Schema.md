@@ -54,7 +54,7 @@ Column Name | Data Type | Details
 `id` | integer | not null, primary key
 `body`|text|not null
 `author`|string|not null, indexed, unique
-`project_id`|string|not null, indexed, unique
+`project_id`|integer|not null, indexed, unique
 `created_at`|datetime|not null
 `updated_at`|datetime|not null
 * `user_id` references `users`
