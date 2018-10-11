@@ -6,4 +6,5 @@ Welcome to the Playables wiki!
 * [Schema](Schema)
 * [Sample State](Sample-State)
 * [Backend Routes](Backend-Routes)
+* [Frontend Routes and components](Frontend-routes-and-components)
 
