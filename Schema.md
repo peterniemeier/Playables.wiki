@@ -15,6 +15,7 @@ Column Name | Data Type | Details
 --- | --- | ---
 `id` | integer | not null, primary key
 `title`|string|not null
+`description`|text|not null
 `created_at`|datetime|not null
 `updated_at`|datetime|not null
 
@@ -51,7 +52,7 @@ Column Name | Data Type | Details
 Column Name | Data Type | Details
 --- | --- | ---
 `id` | integer | not null, primary key
-`body`|string|not null
+`body`|text|not null
 `user_id`|string|not null, indexed, unique
 `project_id`|string|not null, indexed, unique
 `created_at`|datetime|not null
