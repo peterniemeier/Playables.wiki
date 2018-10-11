@@ -1,4 +1,7 @@
 # MVP List
+* User Auth
+* Heroku
+* Production README
 * Projects
 * Commenting on projects
 * Adding photos and videos to projects
