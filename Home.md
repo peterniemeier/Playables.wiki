@@ -1,7 +1,7 @@
 Welcome to the Playables wiki!
 
 # Playables
-* [live site](http://placeholder)
+* [live site](https://playables.herokuapp.com/)
 * [MVP List](MVP-List)
 * [Schema](Schema)
 * [Sample State](Sample-State)
